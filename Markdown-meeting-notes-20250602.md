@@ -12,5 +12,7 @@ Markdown issues:
 - Start by writing the documentation we need and want, then check which one is also needed externally.
 - We need to empty our old storages for documentation, and kill them off to avoid duplication.
 - Use the README.md to define where relevant docs for a single repo is kept.
+- Wait with creating template docs.
+
 
 
